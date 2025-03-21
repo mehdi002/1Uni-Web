@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1uni'yi keşfet!</title>
+    <link rel="icon" href="assets/img/logo.png" type="image/png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-black text-white min-h-screen flex flex-col relative">
+    <header class="p-4">
+        <img src="assets/img/logo.png?height=50&width=50" alt="App Logo" class="w-12 h-12">
+    </header>
+    
+    <main class="flex-grow grid grid-cols-4 items-center p-4 gap-4">
+        <!-- Left Section -->
+        <div class="col-span-4 sm:col-span-2 text-left order-2 sm:order-1">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4 animated-text">
+                1uni'den kolayca <span id="changingWord" class="text-blue-500">notlarını</span> keşfet
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 mt-8">Hem kampüsüne hem ulusala ulaş!</p>
+            <!-- Yeni Buton -->
+            <button id="getAppBtn" class="bg-blue-500 hover:bg-blue-600 text-white font-bold py-3 px-6 rounded-full text-xl transition duration-300 ease-in-out transform hover:scale-105 glow-effect">
+                Uygulamayı İndir
+            </button>
+        </div>
+    
+        <!-- Middle Columns (Empty for spacing) -->
+        <div class="col-span-4 sm:col-span-1 order-3"></div>
+    
+        <!-- Right Section -->
+        <div class="col-span-4 sm:col-span-1 flex justify-center items-center order-1 sm:order-3 sm:justify-self-end sm:h-full">
+            <div class="relative w-64 h-64 place-self-center">
+                <div id="phone1" class="absolute inset-0 w-full h-full">
+                    <img src="assets/img/placeholder.svg?height=400&width=200" alt="App Screenshot 1" class="w-full h-full object-cover rounded-3xl shadow-lg">
+                </div>
+                <div id="phone2" class="absolute inset-0 w-full h-full">
+                    <img src="assets/img/placeholder.svg?height=400&width=200" alt="App Screenshot 2" class="w-full h-full object-cover rounded-3xl shadow-lg">
+                </div>
+                <div id="phone3" class="absolute inset-0 w-full h-full">
+                    <img src="assets/img/placeholder.svg?height=400&width=200" alt="App Screenshot 3" class="w-full h-full object-cover rounded-3xl shadow-lg">
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <footer class="absolute bottom-5 left-5 right-5 p-4 flex justify-between items-end">
+        <!-- Right: QR Code -->
+        <img src="assets/img/qr.png?height=100&width=100" alt="QR Code" class="w-24 h-24">
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
